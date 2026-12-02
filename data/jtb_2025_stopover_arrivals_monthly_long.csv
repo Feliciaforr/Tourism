@@ -1,0 +1,1861 @@
+year,region,market,annual_total,month,arrivals
+2025,Northeast,Connecticut,56642,January,4405
+2025,Northeast,Delaware,10484,January,877
+2025,Northeast,Maine,5066,January,645
+2025,Northeast,Maryland,80850,January,6835
+2025,Northeast,Massachusetts,46943,January,4310
+2025,Northeast,New Hampshire,5692,January,689
+2025,Northeast,New Jersey,102708,January,8975
+2025,Northeast,New York,323720,January,28378
+2025,Northeast,Pennsylvania,80795,January,7326
+2025,Northeast,Rhode Island,4925,January,466
+2025,Northeast,Vermont,2284,January,312
+2025,Northeast,Virginia,47637,January,4020
+2025,Northeast,Washington D.C.,9405,January,829
+2025,Northeast,West Virginia,3549,January,305
+2025,Midwest,Illinois,62752,January,6944
+2025,Midwest,Indiana,24296,January,2894
+2025,Midwest,Iowa,12171,January,2506
+2025,Midwest,Kansas,7964,January,981
+2025,Midwest,Kentucky,11444,January,982
+2025,Midwest,Michigan,33443,January,3690
+2025,Midwest,Minnesota,21238,January,4250
+2025,Midwest,Missouri,22432,January,2299
+2025,Midwest,Nebraska,7424,January,1268
+2025,Midwest,North Dakota,3064,January,767
+2025,Midwest,Ohio,38388,January,3874
+2025,Midwest,South Dakota,3228,January,778
+2025,Midwest,Wisconsin,26647,January,4568
+2025,South,Alabama,18123,January,968
+2025,South,Arkansas,6434,January,466
+2025,South,Florida,304690,January,21097
+2025,South,Georgia,125757,January,7236
+2025,South,Louisiana,15435,January,960
+2025,South,Mississippi,8993,January,540
+2025,South,North Carolina,59110,January,4209
+2025,South,South Carolina,29001,January,2177
+2025,South,Tennessee,24593,January,1882
+2025,West,Alaska,562,January,84
+2025,West,Arizona,10200,January,772
+2025,West,California,49717,January,3768
+2025,West,Colorado,12453,January,1164
+2025,West,Hawaii,495,January,29
+2025,West,Idaho,1671,January,236
+2025,West,Montana,1194,January,184
+2025,West,Nevada,6495,January,499
+2025,West,New Mexico,1782,January,154
+2025,West,Oklahoma,7409,January,410
+2025,West,Oregon,3005,January,304
+2025,West,Texas,85508,January,4840
+2025,West,Utah,3617,January,403
+2025,West,Washington,7483,January,710
+2025,West,Wyoming,835,January,60
+2025,Atlantic Canada,Quebec,50910,January,7875
+2025,Atlantic Canada,New Brunswick,5062,January,338
+2025,Atlantic Canada,Newfoundland,3384,January,184
+2025,Atlantic Canada,Nova Scotia,7823,January,890
+2025,Atlantic Canada,P.E. Island,842,January,79
+2025,Central Canada,Ontario,241749,January,29598
+2025,Western Canada,Alberta,17989,January,2380
+2025,Western Canada,British Columbia,8539,January,906
+2025,Western Canada,Manitoba,6093,January,1215
+2025,Western Canada,Saskatchewan,2902,January,665
+2025,Western Canada,Other Canada,421,January,57
+2025,Northern Europe,U.K.,202160,January,17769
+2025,Northern Europe,Denmark,637,January,128
+2025,Northern Europe,Finland,348,January,67
+2025,Northern Europe,Ireland,1572,January,129
+2025,Northern Europe,Norway,564,January,49
+2025,Northern Europe,Sweden,1111,January,154
+2025,Southern Europe,Greece,250,January,27
+2025,Southern Europe,Italy,7849,January,1254
+2025,Southern Europe,Portugal,6453,January,59
+2025,Southern Europe,Spain,2507,January,241
+2025,Western Europe,Austria,1344,January,241
+2025,Western Europe,Belgium,1383,January,89
+2025,Western Europe,France,4209,January,556
+2025,Western Europe,Germany,13111,January,1740
+2025,Western Europe,Luxemburg,183,January,17
+2025,Western Europe,Netherlands,5684,January,470
+2025,Western Europe,Switzerland,2647,January,365
+2025,Central/East Europe,Czechoslovakia,489,January,97
+2025,Central/East Europe,Hungary,288,January,70
+2025,Central/East Europe,Poland,1319,January,184
+2025,Central/East Europe,Russia,321,January,53
+2025,Central/East Europe,Ukraine,280,January,54
+2025,Central/East Europe,Other Europe,1779,January,298
+2025,Central America,Mexico,5972,January,882
+2025,Central America,Belize,808,January,79
+2025,Central America,Costa Rica,1218,January,121
+2025,Central America,El Salvador,183,January,10
+2025,Central America,Guatemala,798,January,67
+2025,Central America,Honduras,270,January,32
+2025,Central America,Nicaragua,88,January,13
+2025,Central America,Panama,2704,January,222
+2025,South America,Argentina,16001,January,1677
+2025,South America,Bolivia,93,January,2
+2025,South America,Brazil,4587,January,589
+2025,South America,Chile,7568,January,838
+2025,South America,Colombia,6675,January,457
+2025,South America,Ecuador,1481,January,27
+2025,South America,Paraguay,481,January,56
+2025,South America,Peru,6703,January,494
+2025,South America,Uruguay,2911,January,229
+2025,South America,Venezuela,206,January,32
+2025,South America,Other South America,50,January,1
+2025,Caribbean,Antigua,2967,January,199
+2025,Caribbean,Bahamas,8624,January,632
+2025,Caribbean,Barbados,4382,January,304
+2025,Caribbean,Bermuda,2936,January,194
+2025,Caribbean,British Virgin Is.,1559,January,77
+2025,Caribbean,Cayman Is.,28966,January,1946
+2025,Caribbean,Dominica,264,January,29
+2025,Caribbean,Grenada,654,January,30
+2025,Caribbean,Guyana,2515,January,130
+2025,Caribbean,Montserrat,121,January,12
+2025,Caribbean,St. Kitts/Nevis/Anguilla,1242,January,73
+2025,Caribbean,St. Lucia,1002,January,58
+2025,Caribbean,St. Vincent,647,January,67
+2025,Caribbean,Turks & Caicos Is.,4351,January,330
+2025,Caribbean,Trinidad & Tobago,11228,January,906
+2025,Caribbean,Aruba,438,January,22
+2025,Caribbean,Cuba,2232,January,262
+2025,Caribbean,Curacao,634,January,50
+2025,Caribbean,Dominican Republic,4896,January,351
+2025,Caribbean,Guadelope,144,January,7
+2025,Caribbean,Haiti,2096,January,170
+2025,Caribbean,Puerto Rico,927,January,60
+2025,Caribbean,St. Maarten,1560,January,70
+2025,Caribbean,Surinam,329,January,18
+2025,Caribbean,All other Caribbean,756,January,47
+2025,Asia,India,1915,January,122
+2025,Asia,Pakistan,34,January,1
+2025,Asia,Japan,850,January,70
+2025,Asia,China,5279,January,283
+2025,Asia,Taiwan,35,January,7
+2025,Asia,Korea,250,January,29
+2025,Asia,Philippines,498,January,36
+2025,Asia,Singapore,126,January,5
+2025,Asia,Other Asia,400,January,45
+2025,Africa,Ghana,171,January,11
+2025,Africa,Kenya,222,January,7
+2025,Africa,Nigeria,373,January,9
+2025,Africa,South Africa,411,January,92
+2025,Africa,Other Africa,407,January,31
+2025,Other Countries,Israel,742,January,40
+2025,Other Countries,Saudi Arabia,108,January,2
+2025,Other Countries,Turkey,128,January,14
+2025,Other Countries,Egypt,46,January,3
+2025,Other Countries,Kuwait,22,January,0
+2025,Other Countries,Qatar,89,January,3
+2025,Other Countries,Syria,0,January,0
+2025,Other Countries,UAE,555,January,23
+2025,Other Countries,Other Middle East,86,January,7
+2025,Other Countries,Australia,2065,January,180
+2025,Other Countries,New Zealand,297,January,38
+2025,Other Countries,All Other Ctries,85,January,3
+2025,Northeast,Connecticut,56642,February,4536
+2025,Northeast,Delaware,10484,February,754
+2025,Northeast,Maine,5066,February,754
+2025,Northeast,Maryland,80850,February,5733
+2025,Northeast,Massachusetts,46943,February,5331
+2025,Northeast,New Hampshire,5692,February,1149
+2025,Northeast,New Jersey,102708,February,7816
+2025,Northeast,New York,323720,February,28921
+2025,Northeast,Pennsylvania,80795,February,7064
+2025,Northeast,Rhode Island,4925,February,534
+2025,Northeast,Vermont,2284,February,478
+2025,Northeast,Virginia,47637,February,3090
+2025,Northeast,Washington D.C.,9405,February,711
+2025,Northeast,West Virginia,3549,February,336
+2025,Midwest,Illinois,62752,February,6251
+2025,Midwest,Indiana,24296,February,2636
+2025,Midwest,Iowa,12171,February,2381
+2025,Midwest,Kansas,7964,February,794
+2025,Midwest,Kentucky,11444,February,983
+2025,Midwest,Michigan,33443,February,4958
+2025,Midwest,Minnesota,21238,February,4440
+2025,Midwest,Missouri,22432,February,2065
+2025,Midwest,Nebraska,7424,February,1137
+2025,Midwest,North Dakota,3064,February,736
+2025,Midwest,Ohio,38388,February,3650
+2025,Midwest,South Dakota,3228,February,767
+2025,Midwest,Wisconsin,26647,February,5418
+2025,South,Alabama,18123,February,917
+2025,South,Arkansas,6434,February,400
+2025,South,Florida,304690,February,19550
+2025,South,Georgia,125757,February,8202
+2025,South,Louisiana,15435,February,825
+2025,South,Mississippi,8993,February,406
+2025,South,North Carolina,59110,February,3911
+2025,South,South Carolina,29001,February,1938
+2025,South,Tennessee,24593,February,1621
+2025,West,Alaska,562,February,47
+2025,West,Arizona,10200,February,726
+2025,West,California,49717,February,3274
+2025,West,Colorado,12453,February,1166
+2025,West,Hawaii,495,February,33
+2025,West,Idaho,1671,February,242
+2025,West,Montana,1194,February,226
+2025,West,Nevada,6495,February,473
+2025,West,New Mexico,1782,February,113
+2025,West,Oklahoma,7409,February,414
+2025,West,Oregon,3005,February,263
+2025,West,Texas,85508,February,4601
+2025,West,Utah,3617,February,388
+2025,West,Washington,7483,February,783
+2025,West,Wyoming,835,February,122
+2025,Atlantic Canada,Quebec,50910,February,6432
+2025,Atlantic Canada,New Brunswick,5062,February,864
+2025,Atlantic Canada,Newfoundland,3384,February,114
+2025,Atlantic Canada,Nova Scotia,7823,February,1154
+2025,Atlantic Canada,P.E. Island,842,February,157
+2025,Central Canada,Ontario,241749,February,28458
+2025,Western Canada,Alberta,17989,February,2522
+2025,Western Canada,British Columbia,8539,February,846
+2025,Western Canada,Manitoba,6093,February,1414
+2025,Western Canada,Saskatchewan,2902,February,589
+2025,Western Canada,Other Canada,421,February,57
+2025,Northern Europe,U.K.,202160,February,15879
+2025,Northern Europe,Denmark,637,February,100
+2025,Northern Europe,Finland,348,February,55
+2025,Northern Europe,Ireland,1572,February,143
+2025,Northern Europe,Norway,564,February,91
+2025,Northern Europe,Sweden,1111,February,181
+2025,Southern Europe,Greece,250,February,12
+2025,Southern Europe,Italy,7849,February,788
+2025,Southern Europe,Portugal,6453,February,49
+2025,Southern Europe,Spain,2507,February,206
+2025,Western Europe,Austria,1344,February,197
+2025,Western Europe,Belgium,1383,February,146
+2025,Western Europe,France,4209,February,650
+2025,Western Europe,Germany,13111,February,1766
+2025,Western Europe,Luxemburg,183,February,22
+2025,Western Europe,Netherlands,5684,February,562
+2025,Western Europe,Switzerland,2647,February,357
+2025,Central/East Europe,Czechoslovakia,489,February,83
+2025,Central/East Europe,Hungary,288,February,26
+2025,Central/East Europe,Poland,1319,February,203
+2025,Central/East Europe,Russia,321,February,27
+2025,Central/East Europe,Ukraine,280,February,21
+2025,Central/East Europe,Other Europe,1779,February,252
+2025,Central America,Mexico,5972,February,411
+2025,Central America,Belize,808,February,52
+2025,Central America,Costa Rica,1218,February,99
+2025,Central America,El Salvador,183,February,10
+2025,Central America,Guatemala,798,February,53
+2025,Central America,Honduras,270,February,17
+2025,Central America,Nicaragua,88,February,8
+2025,Central America,Panama,2704,February,234
+2025,South America,Argentina,16001,February,1336
+2025,South America,Bolivia,93,February,3
+2025,South America,Brazil,4587,February,381
+2025,South America,Chile,7568,February,932
+2025,South America,Colombia,6675,February,347
+2025,South America,Ecuador,1481,February,27
+2025,South America,Paraguay,481,February,40
+2025,South America,Peru,6703,February,695
+2025,South America,Uruguay,2911,February,155
+2025,South America,Venezuela,206,February,18
+2025,South America,Other South America,50,February,6
+2025,Caribbean,Antigua,2967,February,130
+2025,Caribbean,Bahamas,8624,February,477
+2025,Caribbean,Barbados,4382,February,248
+2025,Caribbean,Bermuda,2936,February,161
+2025,Caribbean,British Virgin Is.,1559,February,72
+2025,Caribbean,Cayman Is.,28966,February,1957
+2025,Caribbean,Dominica,264,February,6
+2025,Caribbean,Grenada,654,February,26
+2025,Caribbean,Guyana,2515,February,151
+2025,Caribbean,Montserrat,121,February,5
+2025,Caribbean,St. Kitts/Nevis/Anguilla,1242,February,46
+2025,Caribbean,St. Lucia,1002,February,60
+2025,Caribbean,St. Vincent,647,February,20
+2025,Caribbean,Turks & Caicos Is.,4351,February,268
+2025,Caribbean,Trinidad & Tobago,11228,February,712
+2025,Caribbean,Aruba,438,February,20
+2025,Caribbean,Cuba,2232,February,197
+2025,Caribbean,Curacao,634,February,34
+2025,Caribbean,Dominican Republic,4896,February,301
+2025,Caribbean,Guadelope,144,February,5
+2025,Caribbean,Haiti,2096,February,140
+2025,Caribbean,Puerto Rico,927,February,60
+2025,Caribbean,St. Maarten,1560,February,82
+2025,Caribbean,Surinam,329,February,14
+2025,Caribbean,All other Caribbean,756,February,56
+2025,Asia,India,1915,February,169
+2025,Asia,Pakistan,34,February,3
+2025,Asia,Japan,850,February,73
+2025,Asia,China,5279,February,366
+2025,Asia,Taiwan,35,February,0
+2025,Asia,Korea,250,February,13
+2025,Asia,Philippines,498,February,56
+2025,Asia,Singapore,126,February,7
+2025,Asia,Other Asia,400,February,39
+2025,Africa,Ghana,171,February,10
+2025,Africa,Kenya,222,February,15
+2025,Africa,Nigeria,373,February,47
+2025,Africa,South Africa,411,February,34
+2025,Africa,Other Africa,407,February,53
+2025,Other Countries,Israel,742,February,38
+2025,Other Countries,Saudi Arabia,108,February,3
+2025,Other Countries,Turkey,128,February,19
+2025,Other Countries,Egypt,46,February,4
+2025,Other Countries,Kuwait,22,February,0
+2025,Other Countries,Qatar,89,February,7
+2025,Other Countries,Syria,0,February,0
+2025,Other Countries,UAE,555,February,26
+2025,Other Countries,Other Middle East,86,February,5
+2025,Other Countries,Australia,2065,February,120
+2025,Other Countries,New Zealand,297,February,10
+2025,Other Countries,All Other Ctries,85,February,3
+2025,Northeast,Connecticut,56642,March,4556
+2025,Northeast,Delaware,10484,March,915
+2025,Northeast,Maine,5066,March,775
+2025,Northeast,Maryland,80850,March,6342
+2025,Northeast,Massachusetts,46943,March,4691
+2025,Northeast,New Hampshire,5692,March,718
+2025,Northeast,New Jersey,102708,March,8910
+2025,Northeast,New York,323720,March,26603
+2025,Northeast,Pennsylvania,80795,March,7720
+2025,Northeast,Rhode Island,4925,March,616
+2025,Northeast,Vermont,2284,March,293
+2025,Northeast,Virginia,47637,March,4617
+2025,Northeast,Washington D.C.,9405,March,913
+2025,Northeast,West Virginia,3549,March,366
+2025,Midwest,Illinois,62752,March,9070
+2025,Midwest,Indiana,24296,March,3360
+2025,Midwest,Iowa,12171,March,2424
+2025,Midwest,Kansas,7964,March,1005
+2025,Midwest,Kentucky,11444,March,1334
+2025,Midwest,Michigan,33443,March,5993
+2025,Midwest,Minnesota,21238,March,5642
+2025,Midwest,Missouri,22432,March,2699
+2025,Midwest,Nebraska,7424,March,1029
+2025,Midwest,North Dakota,3064,March,542
+2025,Midwest,Ohio,38388,March,5062
+2025,Midwest,South Dakota,3228,March,493
+2025,Midwest,Wisconsin,26647,March,6057
+2025,South,Alabama,18123,March,1901
+2025,South,Arkansas,6434,March,927
+2025,South,Florida,304690,March,28213
+2025,South,Georgia,125757,March,10419
+2025,South,Louisiana,15435,March,1063
+2025,South,Mississippi,8993,March,739
+2025,South,North Carolina,59110,March,7142
+2025,South,South Carolina,29001,March,2454
+2025,South,Tennessee,24593,March,3038
+2025,West,Alaska,562,March,81
+2025,West,Arizona,10200,March,1107
+2025,West,California,49717,March,4359
+2025,West,Colorado,12453,March,1809
+2025,West,Hawaii,495,March,47
+2025,West,Idaho,1671,March,269
+2025,West,Montana,1194,March,193
+2025,West,Nevada,6495,March,711
+2025,West,New Mexico,1782,March,226
+2025,West,Oklahoma,7409,March,735
+2025,West,Oregon,3005,March,363
+2025,West,Texas,85508,March,8583
+2025,West,Utah,3617,March,527
+2025,West,Washington,7483,March,788
+2025,West,Wyoming,835,March,192
+2025,Atlantic Canada,Quebec,50910,March,7183
+2025,Atlantic Canada,New Brunswick,5062,March,1467
+2025,Atlantic Canada,Newfoundland,3384,March,635
+2025,Atlantic Canada,Nova Scotia,7823,March,2030
+2025,Atlantic Canada,P.E. Island,842,March,233
+2025,Central Canada,Ontario,241749,March,28775
+2025,Western Canada,Alberta,17989,March,2899
+2025,Western Canada,British Columbia,8539,March,1243
+2025,Western Canada,Manitoba,6093,March,1230
+2025,Western Canada,Saskatchewan,2902,March,364
+2025,Western Canada,Other Canada,421,March,37
+2025,Northern Europe,U.K.,202160,March,16900
+2025,Northern Europe,Denmark,637,March,66
+2025,Northern Europe,Finland,348,March,36
+2025,Northern Europe,Ireland,1572,March,134
+2025,Northern Europe,Norway,564,March,57
+2025,Northern Europe,Sweden,1111,March,122
+2025,Southern Europe,Greece,250,March,26
+2025,Southern Europe,Italy,7849,March,775
+2025,Southern Europe,Portugal,6453,March,29
+2025,Southern Europe,Spain,2507,March,203
+2025,Western Europe,Austria,1344,March,186
+2025,Western Europe,Belgium,1383,March,135
+2025,Western Europe,France,4209,March,395
+2025,Western Europe,Germany,13111,March,2074
+2025,Western Europe,Luxemburg,183,March,13
+2025,Western Europe,Netherlands,5684,March,499
+2025,Western Europe,Switzerland,2647,March,273
+2025,Central/East Europe,Czechoslovakia,489,March,54
+2025,Central/East Europe,Hungary,288,March,56
+2025,Central/East Europe,Poland,1319,March,172
+2025,Central/East Europe,Russia,321,March,26
+2025,Central/East Europe,Ukraine,280,March,23
+2025,Central/East Europe,Other Europe,1779,March,152
+2025,Central America,Mexico,5972,March,601
+2025,Central America,Belize,808,March,46
+2025,Central America,Costa Rica,1218,March,92
+2025,Central America,El Salvador,183,March,23
+2025,Central America,Guatemala,798,March,71
+2025,Central America,Honduras,270,March,19
+2025,Central America,Nicaragua,88,March,7
+2025,Central America,Panama,2704,March,244
+2025,South America,Argentina,16001,March,1167
+2025,South America,Bolivia,93,March,3
+2025,South America,Brazil,4587,March,444
+2025,South America,Chile,7568,March,656
+2025,South America,Colombia,6675,March,381
+2025,South America,Ecuador,1481,March,44
+2025,South America,Paraguay,481,March,16
+2025,South America,Peru,6703,March,682
+2025,South America,Uruguay,2911,March,175
+2025,South America,Venezuela,206,March,13
+2025,South America,Other South America,50,March,3
+2025,Caribbean,Antigua,2967,March,162
+2025,Caribbean,Bahamas,8624,March,632
+2025,Caribbean,Barbados,4382,March,281
+2025,Caribbean,Bermuda,2936,March,194
+2025,Caribbean,British Virgin Is.,1559,March,109
+2025,Caribbean,Cayman Is.,28966,March,2070
+2025,Caribbean,Dominica,264,March,21
+2025,Caribbean,Grenada,654,March,37
+2025,Caribbean,Guyana,2515,March,177
+2025,Caribbean,Montserrat,121,March,4
+2025,Caribbean,St. Kitts/Nevis/Anguilla,1242,March,73
+2025,Caribbean,St. Lucia,1002,March,67
+2025,Caribbean,St. Vincent,647,March,66
+2025,Caribbean,Turks & Caicos Is.,4351,March,283
+2025,Caribbean,Trinidad & Tobago,11228,March,736
+2025,Caribbean,Aruba,438,March,35
+2025,Caribbean,Cuba,2232,March,204
+2025,Caribbean,Curacao,634,March,46
+2025,Caribbean,Dominican Republic,4896,March,258
+2025,Caribbean,Guadelope,144,March,20
+2025,Caribbean,Haiti,2096,March,235
+2025,Caribbean,Puerto Rico,927,March,89
+2025,Caribbean,St. Maarten,1560,March,88
+2025,Caribbean,Surinam,329,March,32
+2025,Caribbean,All other Caribbean,756,March,36
+2025,Asia,India,1915,March,203
+2025,Asia,Pakistan,34,March,1
+2025,Asia,Japan,850,March,97
+2025,Asia,China,5279,March,522
+2025,Asia,Taiwan,35,March,4
+2025,Asia,Korea,250,March,18
+2025,Asia,Philippines,498,March,46
+2025,Asia,Singapore,126,March,17
+2025,Asia,Other Asia,400,March,30
+2025,Africa,Ghana,171,March,15
+2025,Africa,Kenya,222,March,14
+2025,Africa,Nigeria,373,March,25
+2025,Africa,South Africa,411,March,39
+2025,Africa,Other Africa,407,March,23
+2025,Other Countries,Israel,742,March,33
+2025,Other Countries,Saudi Arabia,108,March,6
+2025,Other Countries,Turkey,128,March,21
+2025,Other Countries,Egypt,46,March,0
+2025,Other Countries,Kuwait,22,March,1
+2025,Other Countries,Qatar,89,March,6
+2025,Other Countries,Syria,0,March,0
+2025,Other Countries,UAE,555,March,51
+2025,Other Countries,Other Middle East,86,March,5
+2025,Other Countries,Australia,2065,March,143
+2025,Other Countries,New Zealand,297,March,27
+2025,Other Countries,All Other Ctries,85,March,26
+2025,Northeast,Connecticut,56642,April,5665
+2025,Northeast,Delaware,10484,April,1148
+2025,Northeast,Maine,5066,April,780
+2025,Northeast,Maryland,80850,April,7730
+2025,Northeast,Massachusetts,46943,April,5176
+2025,Northeast,New Hampshire,5692,April,885
+2025,Northeast,New Jersey,102708,April,12016
+2025,Northeast,New York,323720,April,31692
+2025,Northeast,Pennsylvania,80795,April,8305
+2025,Northeast,Rhode Island,4925,April,547
+2025,Northeast,Vermont,2284,April,362
+2025,Northeast,Virginia,47637,April,5255
+2025,Northeast,Washington D.C.,9405,April,873
+2025,Northeast,West Virginia,3549,April,334
+2025,Midwest,Illinois,62752,April,4995
+2025,Midwest,Indiana,24296,April,2347
+2025,Midwest,Iowa,12171,April,715
+2025,Midwest,Kansas,7964,April,502
+2025,Midwest,Kentucky,11444,April,973
+2025,Midwest,Michigan,33443,April,3461
+2025,Midwest,Minnesota,21238,April,1547
+2025,Midwest,Missouri,22432,April,1755
+2025,Midwest,Nebraska,7424,April,639
+2025,Midwest,North Dakota,3064,April,210
+2025,Midwest,Ohio,38388,April,3249
+2025,Midwest,South Dakota,3228,April,265
+2025,Midwest,Wisconsin,26647,April,2131
+2025,South,Alabama,18123,April,1441
+2025,South,Arkansas,6434,April,438
+2025,South,Florida,304690,April,24428
+2025,South,Georgia,125757,April,11956
+2025,South,Louisiana,15435,April,1342
+2025,South,Mississippi,8993,April,737
+2025,South,North Carolina,59110,April,6050
+2025,South,South Carolina,29001,April,3068
+2025,South,Tennessee,24593,April,1650
+2025,West,Alaska,562,April,34
+2025,West,Arizona,10200,April,921
+2025,West,California,49717,April,5132
+2025,West,Colorado,12453,April,1119
+2025,West,Hawaii,495,April,31
+2025,West,Idaho,1671,April,131
+2025,West,Montana,1194,April,152
+2025,West,Nevada,6495,April,562
+2025,West,New Mexico,1782,April,136
+2025,West,Oklahoma,7409,April,535
+2025,West,Oregon,3005,April,300
+2025,West,Texas,85508,April,6274
+2025,West,Utah,3617,April,381
+2025,West,Washington,7483,April,923
+2025,West,Wyoming,835,April,64
+2025,Atlantic Canada,Quebec,50910,April,5919
+2025,Atlantic Canada,New Brunswick,5062,April,1148
+2025,Atlantic Canada,Newfoundland,3384,April,1038
+2025,Atlantic Canada,Nova Scotia,7823,April,1679
+2025,Atlantic Canada,P.E. Island,842,April,164
+2025,Central Canada,Ontario,241749,April,24294
+2025,Western Canada,Alberta,17989,April,1726
+2025,Western Canada,British Columbia,8539,April,883
+2025,Western Canada,Manitoba,6093,April,549
+2025,Western Canada,Saskatchewan,2902,April,266
+2025,Western Canada,Other Canada,421,April,81
+2025,Northern Europe,U.K.,202160,April,19554
+2025,Northern Europe,Denmark,637,April,59
+2025,Northern Europe,Finland,348,April,24
+2025,Northern Europe,Ireland,1572,April,168
+2025,Northern Europe,Norway,564,April,55
+2025,Northern Europe,Sweden,1111,April,64
+2025,Southern Europe,Greece,250,April,35
+2025,Southern Europe,Italy,7849,April,874
+2025,Southern Europe,Portugal,6453,April,76
+2025,Southern Europe,Spain,2507,April,224
+2025,Western Europe,Austria,1344,April,118
+2025,Western Europe,Belgium,1383,April,192
+2025,Western Europe,France,4209,April,576
+2025,Western Europe,Germany,13111,April,1717
+2025,Western Europe,Luxemburg,183,April,30
+2025,Western Europe,Netherlands,5684,April,718
+2025,Western Europe,Switzerland,2647,April,450
+2025,Central/East Europe,Czechoslovakia,489,April,37
+2025,Central/East Europe,Hungary,288,April,48
+2025,Central/East Europe,Poland,1319,April,121
+2025,Central/East Europe,Russia,321,April,24
+2025,Central/East Europe,Ukraine,280,April,14
+2025,Central/East Europe,Other Europe,1779,April,235
+2025,Central America,Mexico,5972,April,476
+2025,Central America,Belize,808,April,61
+2025,Central America,Costa Rica,1218,April,160
+2025,Central America,El Salvador,183,April,20
+2025,Central America,Guatemala,798,April,96
+2025,Central America,Honduras,270,April,51
+2025,Central America,Nicaragua,88,April,8
+2025,Central America,Panama,2704,April,237
+2025,South America,Argentina,16001,April,1268
+2025,South America,Bolivia,93,April,9
+2025,South America,Brazil,4587,April,459
+2025,South America,Chile,7568,April,628
+2025,South America,Colombia,6675,April,520
+2025,South America,Ecuador,1481,April,31
+2025,South America,Paraguay,481,April,24
+2025,South America,Peru,6703,April,617
+2025,South America,Uruguay,2911,April,346
+2025,South America,Venezuela,206,April,16
+2025,South America,Other South America,50,April,12
+2025,Caribbean,Antigua,2967,April,254
+2025,Caribbean,Bahamas,8624,April,780
+2025,Caribbean,Barbados,4382,April,330
+2025,Caribbean,Bermuda,2936,April,300
+2025,Caribbean,British Virgin Is.,1559,April,112
+2025,Caribbean,Cayman Is.,28966,April,2758
+2025,Caribbean,Dominica,264,April,15
+2025,Caribbean,Grenada,654,April,70
+2025,Caribbean,Guyana,2515,April,248
+2025,Caribbean,Montserrat,121,April,11
+2025,Caribbean,St. Kitts/Nevis/Anguilla,1242,April,157
+2025,Caribbean,St. Lucia,1002,April,68
+2025,Caribbean,St. Vincent,647,April,62
+2025,Caribbean,Turks & Caicos Is.,4351,April,446
+2025,Caribbean,Trinidad & Tobago,11228,April,1183
+2025,Caribbean,Aruba,438,April,33
+2025,Caribbean,Cuba,2232,April,174
+2025,Caribbean,Curacao,634,April,27
+2025,Caribbean,Dominican Republic,4896,April,459
+2025,Caribbean,Guadelope,144,April,17
+2025,Caribbean,Haiti,2096,April,219
+2025,Caribbean,Puerto Rico,927,April,81
+2025,Caribbean,St. Maarten,1560,April,143
+2025,Caribbean,Surinam,329,April,20
+2025,Caribbean,All other Caribbean,756,April,78
+2025,Asia,India,1915,April,166
+2025,Asia,Pakistan,34,April,0
+2025,Asia,Japan,850,April,58
+2025,Asia,China,5279,April,527
+2025,Asia,Taiwan,35,April,0
+2025,Asia,Korea,250,April,15
+2025,Asia,Philippines,498,April,68
+2025,Asia,Singapore,126,April,14
+2025,Asia,Other Asia,400,April,29
+2025,Africa,Ghana,171,April,14
+2025,Africa,Kenya,222,April,22
+2025,Africa,Nigeria,373,April,21
+2025,Africa,South Africa,411,April,45
+2025,Africa,Other Africa,407,April,41
+2025,Other Countries,Israel,742,April,51
+2025,Other Countries,Saudi Arabia,108,April,7
+2025,Other Countries,Turkey,128,April,18
+2025,Other Countries,Egypt,46,April,4
+2025,Other Countries,Kuwait,22,April,1
+2025,Other Countries,Qatar,89,April,9
+2025,Other Countries,Syria,0,April,0
+2025,Other Countries,UAE,555,April,38
+2025,Other Countries,Other Middle East,86,April,14
+2025,Other Countries,Australia,2065,April,198
+2025,Other Countries,New Zealand,297,April,38
+2025,Other Countries,All Other Ctries,85,April,5
+2025,Northeast,Connecticut,56642,May,4313
+2025,Northeast,Delaware,10484,May,920
+2025,Northeast,Maine,5066,May,349
+2025,Northeast,Maryland,80850,May,7133
+2025,Northeast,Massachusetts,46943,May,3628
+2025,Northeast,New Hampshire,5692,May,354
+2025,Northeast,New Jersey,102708,May,8548
+2025,Northeast,New York,323720,May,24839
+2025,Northeast,Pennsylvania,80795,May,7747
+2025,Northeast,Rhode Island,4925,May,464
+2025,Northeast,Vermont,2284,May,108
+2025,Northeast,Virginia,47637,May,4474
+2025,Northeast,Washington D.C.,9405,May,890
+2025,Northeast,West Virginia,3549,May,357
+2025,Midwest,Illinois,62752,May,5354
+2025,Midwest,Indiana,24296,May,2039
+2025,Midwest,Iowa,12171,May,577
+2025,Midwest,Kansas,7964,May,861
+2025,Midwest,Kentucky,11444,May,1097
+2025,Midwest,Michigan,33443,May,2837
+2025,Midwest,Minnesota,21238,May,755
+2025,Midwest,Missouri,22432,May,2437
+2025,Midwest,Nebraska,7424,May,743
+2025,Midwest,North Dakota,3064,May,113
+2025,Midwest,Ohio,38388,May,3681
+2025,Midwest,South Dakota,3228,May,167
+2025,Midwest,Wisconsin,26647,May,1535
+2025,South,Alabama,18123,May,2575
+2025,South,Arkansas,6434,May,701
+2025,South,Florida,304690,May,26788
+2025,South,Georgia,125757,May,13411
+2025,South,Louisiana,15435,May,1975
+2025,South,Mississippi,8993,May,1349
+2025,South,North Carolina,59110,May,5886
+2025,South,South Carolina,29001,May,3118
+2025,South,Tennessee,24593,May,2642
+2025,West,Alaska,562,May,45
+2025,West,Arizona,10200,May,1275
+2025,West,California,49717,May,4677
+2025,West,Colorado,12453,May,1409
+2025,West,Hawaii,495,May,36
+2025,West,Idaho,1671,May,145
+2025,West,Montana,1194,May,61
+2025,West,Nevada,6495,May,748
+2025,West,New Mexico,1782,May,235
+2025,West,Oklahoma,7409,May,932
+2025,West,Oregon,3005,May,281
+2025,West,Texas,85508,May,9426
+2025,West,Utah,3617,May,428
+2025,West,Washington,7483,May,668
+2025,West,Wyoming,835,May,57
+2025,Atlantic Canada,Quebec,50910,May,2846
+2025,Atlantic Canada,New Brunswick,5062,May,297
+2025,Atlantic Canada,Newfoundland,3384,May,526
+2025,Atlantic Canada,Nova Scotia,7823,May,519
+2025,Atlantic Canada,P.E. Island,842,May,80
+2025,Central Canada,Ontario,241749,May,20339
+2025,Western Canada,Alberta,17989,May,1190
+2025,Western Canada,British Columbia,8539,May,670
+2025,Western Canada,Manitoba,6093,May,168
+2025,Western Canada,Saskatchewan,2902,May,121
+2025,Western Canada,Other Canada,421,May,20
+2025,Northern Europe,U.K.,202160,May,18770
+2025,Northern Europe,Denmark,637,May,23
+2025,Northern Europe,Finland,348,May,13
+2025,Northern Europe,Ireland,1572,May,143
+2025,Northern Europe,Norway,564,May,17
+2025,Northern Europe,Sweden,1111,May,46
+2025,Southern Europe,Greece,250,May,23
+2025,Southern Europe,Italy,7849,May,151
+2025,Southern Europe,Portugal,6453,May,35
+2025,Southern Europe,Spain,2507,May,188
+2025,Western Europe,Austria,1344,May,86
+2025,Western Europe,Belgium,1383,May,89
+2025,Western Europe,France,4209,May,298
+2025,Western Europe,Germany,13111,May,647
+2025,Western Europe,Luxemburg,183,May,3
+2025,Western Europe,Netherlands,5684,May,481
+2025,Western Europe,Switzerland,2647,May,113
+2025,Central/East Europe,Czechoslovakia,489,May,25
+2025,Central/East Europe,Hungary,288,May,10
+2025,Central/East Europe,Poland,1319,May,43
+2025,Central/East Europe,Russia,321,May,25
+2025,Central/East Europe,Ukraine,280,May,21
+2025,Central/East Europe,Other Europe,1779,May,107
+2025,Central America,Mexico,5972,May,541
+2025,Central America,Belize,808,May,60
+2025,Central America,Costa Rica,1218,May,93
+2025,Central America,El Salvador,183,May,13
+2025,Central America,Guatemala,798,May,63
+2025,Central America,Honduras,270,May,22
+2025,Central America,Nicaragua,88,May,9
+2025,Central America,Panama,2704,May,267
+2025,South America,Argentina,16001,May,1501
+2025,South America,Bolivia,93,May,14
+2025,South America,Brazil,4587,May,308
+2025,South America,Chile,7568,May,713
+2025,South America,Colombia,6675,May,480
+2025,South America,Ecuador,1481,May,39
+2025,South America,Paraguay,481,May,70
+2025,South America,Peru,6703,May,798
+2025,South America,Uruguay,2911,May,338
+2025,South America,Venezuela,206,May,15
+2025,South America,Other South America,50,May,1
+2025,Caribbean,Antigua,2967,May,210
+2025,Caribbean,Bahamas,8624,May,631
+2025,Caribbean,Barbados,4382,May,375
+2025,Caribbean,Bermuda,2936,May,286
+2025,Caribbean,British Virgin Is.,1559,May,79
+2025,Caribbean,Cayman Is.,28966,May,2134
+2025,Caribbean,Dominica,264,May,20
+2025,Caribbean,Grenada,654,May,60
+2025,Caribbean,Guyana,2515,May,196
+2025,Caribbean,Montserrat,121,May,9
+2025,Caribbean,St. Kitts/Nevis/Anguilla,1242,May,96
+2025,Caribbean,St. Lucia,1002,May,72
+2025,Caribbean,St. Vincent,647,May,47
+2025,Caribbean,Turks & Caicos Is.,4351,May,249
+2025,Caribbean,Trinidad & Tobago,11228,May,1021
+2025,Caribbean,Aruba,438,May,28
+2025,Caribbean,Cuba,2232,May,180
+2025,Caribbean,Curacao,634,May,46
+2025,Caribbean,Dominican Republic,4896,May,450
+2025,Caribbean,Guadelope,144,May,14
+2025,Caribbean,Haiti,2096,May,257
+2025,Caribbean,Puerto Rico,927,May,98
+2025,Caribbean,St. Maarten,1560,May,72
+2025,Caribbean,Surinam,329,May,37
+2025,Caribbean,All other Caribbean,756,May,85
+2025,Asia,India,1915,May,262
+2025,Asia,Pakistan,34,May,3
+2025,Asia,Japan,850,May,50
+2025,Asia,China,5279,May,495
+2025,Asia,Taiwan,35,May,0
+2025,Asia,Korea,250,May,25
+2025,Asia,Philippines,498,May,33
+2025,Asia,Singapore,126,May,12
+2025,Asia,Other Asia,400,May,15
+2025,Africa,Ghana,171,May,6
+2025,Africa,Kenya,222,May,11
+2025,Africa,Nigeria,373,May,34
+2025,Africa,South Africa,411,May,40
+2025,Africa,Other Africa,407,May,37
+2025,Other Countries,Israel,742,May,157
+2025,Other Countries,Saudi Arabia,108,May,4
+2025,Other Countries,Turkey,128,May,10
+2025,Other Countries,Egypt,46,May,5
+2025,Other Countries,Kuwait,22,May,0
+2025,Other Countries,Qatar,89,May,3
+2025,Other Countries,Syria,0,May,0
+2025,Other Countries,UAE,555,May,34
+2025,Other Countries,Other Middle East,86,May,9
+2025,Other Countries,Australia,2065,May,146
+2025,Other Countries,New Zealand,297,May,23
+2025,Other Countries,All Other Ctries,85,May,4
+2025,Northeast,Connecticut,56642,June,6095
+2025,Northeast,Delaware,10484,June,1317
+2025,Northeast,Maine,5066,June,245
+2025,Northeast,Maryland,80850,June,8960
+2025,Northeast,Massachusetts,46943,June,4259
+2025,Northeast,New Hampshire,5692,June,315
+2025,Northeast,New Jersey,102708,June,10529
+2025,Northeast,New York,323720,June,28392
+2025,Northeast,Pennsylvania,80795,June,9590
+2025,Northeast,Rhode Island,4925,June,446
+2025,Northeast,Vermont,2284,June,126
+2025,Northeast,Virginia,47637,June,6049
+2025,Northeast,Washington D.C.,9405,June,950
+2025,Northeast,West Virginia,3549,June,465
+2025,Midwest,Illinois,62752,June,7425
+2025,Midwest,Indiana,24296,June,2518
+2025,Midwest,Iowa,12171,June,809
+2025,Midwest,Kansas,7964,June,984
+2025,Midwest,Kentucky,11444,June,1740
+2025,Midwest,Michigan,33443,June,2569
+2025,Midwest,Minnesota,21238,June,794
+2025,Midwest,Missouri,22432,June,2651
+2025,Midwest,Nebraska,7424,June,561
+2025,Midwest,North Dakota,3064,June,141
+2025,Midwest,Ohio,38388,June,4722
+2025,Midwest,South Dakota,3228,June,181
+2025,Midwest,Wisconsin,26647,June,1395
+2025,South,Alabama,18123,June,2948
+2025,South,Arkansas,6434,June,915
+2025,South,Florida,304690,June,35523
+2025,South,Georgia,125757,June,17025
+2025,South,Louisiana,15435,June,2575
+2025,South,Mississippi,8993,June,1708
+2025,South,North Carolina,59110,June,7484
+2025,South,South Carolina,29001,June,4201
+2025,South,Tennessee,24593,June,3682
+2025,West,Alaska,562,June,45
+2025,West,Arizona,10200,June,1280
+2025,West,California,49717,June,6728
+2025,West,Colorado,12453,June,1363
+2025,West,Hawaii,495,June,46
+2025,West,Idaho,1671,June,147
+2025,West,Montana,1194,June,76
+2025,West,Nevada,6495,June,849
+2025,West,New Mexico,1782,June,287
+2025,West,Oklahoma,7409,June,1259
+2025,West,Oregon,3005,June,285
+2025,West,Texas,85508,June,13455
+2025,West,Utah,3617,June,259
+2025,West,Washington,7483,June,590
+2025,West,Wyoming,835,June,86
+2025,Atlantic Canada,Quebec,50910,June,3179
+2025,Atlantic Canada,New Brunswick,5062,June,123
+2025,Atlantic Canada,Newfoundland,3384,June,116
+2025,Atlantic Canada,Nova Scotia,7823,June,175
+2025,Atlantic Canada,P.E. Island,842,June,7
+2025,Central Canada,Ontario,241749,June,16484
+2025,Western Canada,Alberta,17989,June,828
+2025,Western Canada,British Columbia,8539,June,472
+2025,Western Canada,Manitoba,6093,June,146
+2025,Western Canada,Saskatchewan,2902,June,85
+2025,Western Canada,Other Canada,421,June,15
+2025,Northern Europe,U.K.,202160,June,18508
+2025,Northern Europe,Denmark,637,June,32
+2025,Northern Europe,Finland,348,June,22
+2025,Northern Europe,Ireland,1572,June,187
+2025,Northern Europe,Norway,564,June,61
+2025,Northern Europe,Sweden,1111,June,58
+2025,Southern Europe,Greece,250,June,23
+2025,Southern Europe,Italy,7849,June,235
+2025,Southern Europe,Portugal,6453,June,1436
+2025,Southern Europe,Spain,2507,June,179
+2025,Western Europe,Austria,1344,June,29
+2025,Western Europe,Belgium,1383,June,79
+2025,Western Europe,France,4209,June,195
+2025,Western Europe,Germany,13111,June,561
+2025,Western Europe,Luxemburg,183,June,9
+2025,Western Europe,Netherlands,5684,June,441
+2025,Western Europe,Switzerland,2647,June,99
+2025,Central/East Europe,Czechoslovakia,489,June,30
+2025,Central/East Europe,Hungary,288,June,3
+2025,Central/East Europe,Poland,1319,June,86
+2025,Central/East Europe,Russia,321,June,21
+2025,Central/East Europe,Ukraine,280,June,43
+2025,Central/East Europe,Other Europe,1779,June,75
+2025,Central America,Mexico,5972,June,409
+2025,Central America,Belize,808,June,50
+2025,Central America,Costa Rica,1218,June,139
+2025,Central America,El Salvador,183,June,9
+2025,Central America,Guatemala,798,June,144
+2025,Central America,Honduras,270,June,24
+2025,Central America,Nicaragua,88,June,11
+2025,Central America,Panama,2704,June,235
+2025,South America,Argentina,16001,June,1209
+2025,South America,Bolivia,93,June,4
+2025,South America,Brazil,4587,June,463
+2025,South America,Chile,7568,June,864
+2025,South America,Colombia,6675,June,590
+2025,South America,Ecuador,1481,June,36
+2025,South America,Paraguay,481,June,43
+2025,South America,Peru,6703,June,448
+2025,South America,Uruguay,2911,June,388
+2025,South America,Venezuela,206,June,13
+2025,South America,Other South America,50,June,4
+2025,Caribbean,Antigua,2967,June,288
+2025,Caribbean,Bahamas,8624,June,894
+2025,Caribbean,Barbados,4382,June,367
+2025,Caribbean,Bermuda,2936,June,293
+2025,Caribbean,British Virgin Is.,1559,June,159
+2025,Caribbean,Cayman Is.,28966,June,2570
+2025,Caribbean,Dominica,264,June,35
+2025,Caribbean,Grenada,654,June,54
+2025,Caribbean,Guyana,2515,June,172
+2025,Caribbean,Montserrat,121,June,11
+2025,Caribbean,St. Kitts/Nevis/Anguilla,1242,June,103
+2025,Caribbean,St. Lucia,1002,June,80
+2025,Caribbean,St. Vincent,647,June,48
+2025,Caribbean,Turks & Caicos Is.,4351,June,327
+2025,Caribbean,Trinidad & Tobago,11228,June,1037
+2025,Caribbean,Aruba,438,June,23
+2025,Caribbean,Cuba,2232,June,154
+2025,Caribbean,Curacao,634,June,35
+2025,Caribbean,Dominican Republic,4896,June,388
+2025,Caribbean,Guadelope,144,June,13
+2025,Caribbean,Haiti,2096,June,127
+2025,Caribbean,Puerto Rico,927,June,116
+2025,Caribbean,St. Maarten,1560,June,137
+2025,Caribbean,Surinam,329,June,19
+2025,Caribbean,All other Caribbean,756,June,63
+2025,Asia,India,1915,June,163
+2025,Asia,Pakistan,34,June,3
+2025,Asia,Japan,850,June,67
+2025,Asia,China,5279,June,393
+2025,Asia,Taiwan,35,June,2
+2025,Asia,Korea,250,June,22
+2025,Asia,Philippines,498,June,37
+2025,Asia,Singapore,126,June,14
+2025,Asia,Other Asia,400,June,28
+2025,Africa,Ghana,171,June,47
+2025,Africa,Kenya,222,June,40
+2025,Africa,Nigeria,373,June,48
+2025,Africa,South Africa,411,June,33
+2025,Africa,Other Africa,407,June,21
+2025,Other Countries,Israel,742,June,82
+2025,Other Countries,Saudi Arabia,108,June,5
+2025,Other Countries,Turkey,128,June,7
+2025,Other Countries,Egypt,46,June,2
+2025,Other Countries,Kuwait,22,June,12
+2025,Other Countries,Qatar,89,June,8
+2025,Other Countries,Syria,0,June,0
+2025,Other Countries,UAE,555,June,33
+2025,Other Countries,Other Middle East,86,June,5
+2025,Other Countries,Australia,2065,June,146
+2025,Other Countries,New Zealand,297,June,36
+2025,Other Countries,All Other Ctries,85,June,4
+2025,Northeast,Connecticut,56642,July,7385
+2025,Northeast,Delaware,10484,July,1403
+2025,Northeast,Maine,5066,July,202
+2025,Northeast,Maryland,80850,July,11232
+2025,Northeast,Massachusetts,46943,July,4988
+2025,Northeast,New Hampshire,5692,July,311
+2025,Northeast,New Jersey,102708,July,13369
+2025,Northeast,New York,323720,July,40259
+2025,Northeast,Pennsylvania,80795,July,9509
+2025,Northeast,Rhode Island,4925,July,443
+2025,Northeast,Vermont,2284,July,126
+2025,Northeast,Virginia,47637,July,6010
+2025,Northeast,Washington D.C.,9405,July,1195
+2025,Northeast,West Virginia,3549,July,432
+2025,Midwest,Illinois,62752,July,6946
+2025,Midwest,Indiana,24296,July,2197
+2025,Midwest,Iowa,12171,July,673
+2025,Midwest,Kansas,7964,July,880
+2025,Midwest,Kentucky,11444,July,1316
+2025,Midwest,Michigan,33443,July,2272
+2025,Midwest,Minnesota,21238,July,599
+2025,Midwest,Missouri,22432,July,2668
+2025,Midwest,Nebraska,7424,July,663
+2025,Midwest,North Dakota,3064,July,74
+2025,Midwest,Ohio,38388,July,4315
+2025,Midwest,South Dakota,3228,July,86
+2025,Midwest,Wisconsin,26647,July,1120
+2025,South,Alabama,18123,July,2384
+2025,South,Arkansas,6434,July,891
+2025,South,Florida,304690,July,39670
+2025,South,Georgia,125757,July,16493
+2025,South,Louisiana,15435,July,2597
+2025,South,Mississippi,8993,July,1131
+2025,South,North Carolina,59110,July,7477
+2025,South,South Carolina,29001,July,3427
+2025,South,Tennessee,24593,July,3109
+2025,West,Alaska,562,July,32
+2025,West,Arizona,10200,July,1122
+2025,West,California,49717,July,6956
+2025,West,Colorado,12453,July,1173
+2025,West,Hawaii,495,July,82
+2025,West,Idaho,1671,July,97
+2025,West,Montana,1194,July,35
+2025,West,Nevada,6495,July,852
+2025,West,New Mexico,1782,July,212
+2025,West,Oklahoma,7409,July,1095
+2025,West,Oregon,3005,July,299
+2025,West,Texas,85508,July,14121
+2025,West,Utah,3617,July,301
+2025,West,Washington,7483,July,685
+2025,West,Wyoming,835,July,74
+2025,Atlantic Canada,Quebec,50910,July,4403
+2025,Atlantic Canada,New Brunswick,5062,July,80
+2025,Atlantic Canada,Newfoundland,3384,July,82
+2025,Atlantic Canada,Nova Scotia,7823,July,193
+2025,Atlantic Canada,P.E. Island,842,July,30
+2025,Central Canada,Ontario,241749,July,20312
+2025,Western Canada,Alberta,17989,July,1260
+2025,Western Canada,British Columbia,8539,July,587
+2025,Western Canada,Manitoba,6093,July,259
+2025,Western Canada,Saskatchewan,2902,July,137
+2025,Western Canada,Other Canada,421,July,32
+2025,Northern Europe,U.K.,202160,July,21312
+2025,Northern Europe,Denmark,637,July,101
+2025,Northern Europe,Finland,348,July,29
+2025,Northern Europe,Ireland,1572,July,162
+2025,Northern Europe,Norway,564,July,85
+2025,Northern Europe,Sweden,1111,July,97
+2025,Southern Europe,Greece,250,July,17
+2025,Southern Europe,Italy,7849,July,433
+2025,Southern Europe,Portugal,6453,July,1691
+2025,Southern Europe,Spain,2507,July,274
+2025,Western Europe,Austria,1344,July,115
+2025,Western Europe,Belgium,1383,July,242
+2025,Western Europe,France,4209,July,344
+2025,Western Europe,Germany,13111,July,811
+2025,Western Europe,Luxemburg,183,July,17
+2025,Western Europe,Netherlands,5684,July,674
+2025,Western Europe,Switzerland,2647,July,284
+2025,Central/East Europe,Czechoslovakia,489,July,42
+2025,Central/East Europe,Hungary,288,July,15
+2025,Central/East Europe,Poland,1319,July,113
+2025,Central/East Europe,Russia,321,July,32
+2025,Central/East Europe,Ukraine,280,July,11
+2025,Central/East Europe,Other Europe,1779,July,139
+2025,Central America,Mexico,5972,July,463
+2025,Central America,Belize,808,July,76
+2025,Central America,Costa Rica,1218,July,128
+2025,Central America,El Salvador,183,July,11
+2025,Central America,Guatemala,798,July,45
+2025,Central America,Honduras,270,July,22
+2025,Central America,Nicaragua,88,July,3
+2025,Central America,Panama,2704,July,285
+2025,South America,Argentina,16001,July,1589
+2025,South America,Bolivia,93,July,18
+2025,South America,Brazil,4587,July,387
+2025,South America,Chile,7568,July,682
+2025,South America,Colombia,6675,July,539
+2025,South America,Ecuador,1481,July,340
+2025,South America,Paraguay,481,July,19
+2025,South America,Peru,6703,July,1000
+2025,South America,Uruguay,2911,July,188
+2025,South America,Venezuela,206,July,20
+2025,South America,Other South America,50,July,12
+2025,Caribbean,Antigua,2967,July,470
+2025,Caribbean,Bahamas,8624,July,1308
+2025,Caribbean,Barbados,4382,July,595
+2025,Caribbean,Bermuda,2936,July,376
+2025,Caribbean,British Virgin Is.,1559,July,167
+2025,Caribbean,Cayman Is.,28966,July,3459
+2025,Caribbean,Dominica,264,July,39
+2025,Caribbean,Grenada,654,July,96
+2025,Caribbean,Guyana,2515,July,528
+2025,Caribbean,Montserrat,121,July,28
+2025,Caribbean,St. Kitts/Nevis/Anguilla,1242,July,192
+2025,Caribbean,St. Lucia,1002,July,161
+2025,Caribbean,St. Vincent,647,July,62
+2025,Caribbean,Turks & Caicos Is.,4351,July,646
+2025,Caribbean,Trinidad & Tobago,11228,July,1158
+2025,Caribbean,Aruba,438,July,110
+2025,Caribbean,Cuba,2232,July,271
+2025,Caribbean,Curacao,634,July,81
+2025,Caribbean,Dominican Republic,4896,July,481
+2025,Caribbean,Guadelope,144,July,24
+2025,Caribbean,Haiti,2096,July,86
+2025,Caribbean,Puerto Rico,927,July,136
+2025,Caribbean,St. Maarten,1560,July,294
+2025,Caribbean,Surinam,329,July,48
+2025,Caribbean,All other Caribbean,756,July,114
+2025,Asia,India,1915,July,211
+2025,Asia,Pakistan,34,July,2
+2025,Asia,Japan,850,July,91
+2025,Asia,China,5279,July,579
+2025,Asia,Taiwan,35,July,0
+2025,Asia,Korea,250,July,20
+2025,Asia,Philippines,498,July,38
+2025,Asia,Singapore,126,July,22
+2025,Asia,Other Asia,400,July,43
+2025,Africa,Ghana,171,July,20
+2025,Africa,Kenya,222,July,28
+2025,Africa,Nigeria,373,July,48
+2025,Africa,South Africa,411,July,33
+2025,Africa,Other Africa,407,July,68
+2025,Other Countries,Israel,742,July,137
+2025,Other Countries,Saudi Arabia,108,July,35
+2025,Other Countries,Turkey,128,July,13
+2025,Other Countries,Egypt,46,July,4
+2025,Other Countries,Kuwait,22,July,2
+2025,Other Countries,Qatar,89,July,36
+2025,Other Countries,Syria,0,July,0
+2025,Other Countries,UAE,555,July,154
+2025,Other Countries,Other Middle East,86,July,9
+2025,Other Countries,Australia,2065,July,628
+2025,Other Countries,New Zealand,297,July,27
+2025,Other Countries,All Other Ctries,85,July,26
+2025,Northeast,Connecticut,56642,August,6010
+2025,Northeast,Delaware,10484,August,1133
+2025,Northeast,Maine,5066,August,268
+2025,Northeast,Maryland,80850,August,9448
+2025,Northeast,Massachusetts,46943,August,4767
+2025,Northeast,New Hampshire,5692,August,268
+2025,Northeast,New Jersey,102708,August,12629
+2025,Northeast,New York,323720,August,37790
+2025,Northeast,Pennsylvania,80795,August,8144
+2025,Northeast,Rhode Island,4925,August,484
+2025,Northeast,Vermont,2284,August,95
+2025,Northeast,Virginia,47637,August,4604
+2025,Northeast,Washington D.C.,9405,August,1053
+2025,Northeast,West Virginia,3549,August,314
+2025,Midwest,Illinois,62752,August,4886
+2025,Midwest,Indiana,24296,August,1553
+2025,Midwest,Iowa,12171,August,515
+2025,Midwest,Kansas,7964,August,459
+2025,Midwest,Kentucky,11444,August,702
+2025,Midwest,Michigan,33443,August,2297
+2025,Midwest,Minnesota,21238,August,783
+2025,Midwest,Missouri,22432,August,1590
+2025,Midwest,Nebraska,7424,August,249
+2025,Midwest,North Dakota,3064,August,69
+2025,Midwest,Ohio,38388,August,3067
+2025,Midwest,South Dakota,3228,August,84
+2025,Midwest,Wisconsin,26647,August,1055
+2025,South,Alabama,18123,August,1439
+2025,South,Arkansas,6434,August,433
+2025,South,Florida,304690,August,27747
+2025,South,Georgia,125757,August,10151
+2025,South,Louisiana,15435,August,1086
+2025,South,Mississippi,8993,August,649
+2025,South,North Carolina,59110,August,4922
+2025,South,South Carolina,29001,August,2188
+2025,South,Tennessee,24593,August,1527
+2025,West,Alaska,562,August,43
+2025,West,Arizona,10200,August,729
+2025,West,California,49717,August,4779
+2025,West,Colorado,12453,August,739
+2025,West,Hawaii,495,August,35
+2025,West,Idaho,1671,August,106
+2025,West,Montana,1194,August,25
+2025,West,Nevada,6495,August,490
+2025,West,New Mexico,1782,August,110
+2025,West,Oklahoma,7409,August,559
+2025,West,Oregon,3005,August,278
+2025,West,Texas,85508,August,7198
+2025,West,Utah,3617,August,161
+2025,West,Washington,7483,August,632
+2025,West,Wyoming,835,August,40
+2025,Atlantic Canada,Quebec,50910,August,3958
+2025,Atlantic Canada,New Brunswick,5062,August,90
+2025,Atlantic Canada,Newfoundland,3384,August,68
+2025,Atlantic Canada,Nova Scotia,7823,August,148
+2025,Atlantic Canada,P.E. Island,842,August,3
+2025,Central Canada,Ontario,241749,August,19529
+2025,Western Canada,Alberta,17989,August,1026
+2025,Western Canada,British Columbia,8539,August,602
+2025,Western Canada,Manitoba,6093,August,173
+2025,Western Canada,Saskatchewan,2902,August,112
+2025,Western Canada,Other Canada,421,August,21
+2025,Northern Europe,U.K.,202160,August,19774
+2025,Northern Europe,Denmark,637,August,17
+2025,Northern Europe,Finland,348,August,15
+2025,Northern Europe,Ireland,1572,August,131
+2025,Northern Europe,Norway,564,August,24
+2025,Northern Europe,Sweden,1111,August,31
+2025,Southern Europe,Greece,250,August,18
+2025,Southern Europe,Italy,7849,August,1143
+2025,Southern Europe,Portugal,6453,August,1405
+2025,Southern Europe,Spain,2507,August,307
+2025,Western Europe,Austria,1344,August,57
+2025,Western Europe,Belgium,1383,August,92
+2025,Western Europe,France,4209,August,457
+2025,Western Europe,Germany,13111,August,659
+2025,Western Europe,Luxemburg,183,August,20
+2025,Western Europe,Netherlands,5684,August,504
+2025,Western Europe,Switzerland,2647,August,86
+2025,Central/East Europe,Czechoslovakia,489,August,18
+2025,Central/East Europe,Hungary,288,August,3
+2025,Central/East Europe,Poland,1319,August,89
+2025,Central/East Europe,Russia,321,August,21
+2025,Central/East Europe,Ukraine,280,August,12
+2025,Central/East Europe,Other Europe,1779,August,81
+2025,Central America,Mexico,5972,August,486
+2025,Central America,Belize,808,August,93
+2025,Central America,Costa Rica,1218,August,95
+2025,Central America,El Salvador,183,August,11
+2025,Central America,Guatemala,798,August,62
+2025,Central America,Honduras,270,August,17
+2025,Central America,Nicaragua,88,August,8
+2025,Central America,Panama,2704,August,199
+2025,South America,Argentina,16001,August,1774
+2025,South America,Bolivia,93,August,13
+2025,South America,Brazil,4587,August,287
+2025,South America,Chile,7568,August,651
+2025,South America,Colombia,6675,August,532
+2025,South America,Ecuador,1481,August,723
+2025,South America,Paraguay,481,August,33
+2025,South America,Peru,6703,August,653
+2025,South America,Uruguay,2911,August,253
+2025,South America,Venezuela,206,August,16
+2025,South America,Other South America,50,August,5
+2025,Caribbean,Antigua,2967,August,368
+2025,Caribbean,Bahamas,8624,August,925
+2025,Caribbean,Barbados,4382,August,391
+2025,Caribbean,Bermuda,2936,August,331
+2025,Caribbean,British Virgin Is.,1559,August,228
+2025,Caribbean,Cayman Is.,28966,August,2979
+2025,Caribbean,Dominica,264,August,39
+2025,Caribbean,Grenada,654,August,86
+2025,Caribbean,Guyana,2515,August,317
+2025,Caribbean,Montserrat,121,August,20
+2025,Caribbean,St. Kitts/Nevis/Anguilla,1242,August,161
+2025,Caribbean,St. Lucia,1002,August,122
+2025,Caribbean,St. Vincent,647,August,115
+2025,Caribbean,Turks & Caicos Is.,4351,August,539
+2025,Caribbean,Trinidad & Tobago,11228,August,1227
+2025,Caribbean,Aruba,438,August,41
+2025,Caribbean,Cuba,2232,August,205
+2025,Caribbean,Curacao,634,August,52
+2025,Caribbean,Dominican Republic,4896,August,427
+2025,Caribbean,Guadelope,144,August,16
+2025,Caribbean,Haiti,2096,August,112
+2025,Caribbean,Puerto Rico,927,August,56
+2025,Caribbean,St. Maarten,1560,August,195
+2025,Caribbean,Surinam,329,August,61
+2025,Caribbean,All other Caribbean,756,August,85
+2025,Asia,India,1915,August,141
+2025,Asia,Pakistan,34,August,9
+2025,Asia,Japan,850,August,57
+2025,Asia,China,5279,August,413
+2025,Asia,Taiwan,35,August,0
+2025,Asia,Korea,250,August,36
+2025,Asia,Philippines,498,August,51
+2025,Asia,Singapore,126,August,3
+2025,Asia,Other Asia,400,August,29
+2025,Africa,Ghana,171,August,17
+2025,Africa,Kenya,222,August,12
+2025,Africa,Nigeria,373,August,61
+2025,Africa,South Africa,411,August,18
+2025,Africa,Other Africa,407,August,24
+2025,Other Countries,Israel,742,August,43
+2025,Other Countries,Saudi Arabia,108,August,15
+2025,Other Countries,Turkey,128,August,7
+2025,Other Countries,Egypt,46,August,4
+2025,Other Countries,Kuwait,22,August,1
+2025,Other Countries,Qatar,89,August,9
+2025,Other Countries,Syria,0,August,0
+2025,Other Countries,UAE,555,August,56
+2025,Other Countries,Other Middle East,86,August,8
+2025,Other Countries,Australia,2065,August,98
+2025,Other Countries,New Zealand,297,August,11
+2025,Other Countries,All Other Ctries,85,August,1
+2025,Northeast,Connecticut,56642,September,2943
+2025,Northeast,Delaware,10484,September,600
+2025,Northeast,Maine,5066,September,185
+2025,Northeast,Maryland,80850,September,5346
+2025,Northeast,Massachusetts,46943,September,2092
+2025,Northeast,New Hampshire,5692,September,305
+2025,Northeast,New Jersey,102708,September,5295
+2025,Northeast,New York,323720,September,19043
+2025,Northeast,Pennsylvania,80795,September,4489
+2025,Northeast,Rhode Island,4925,September,235
+2025,Northeast,Vermont,2284,September,64
+2025,Northeast,Virginia,47637,September,3036
+2025,Northeast,Washington D.C.,9405,September,613
+2025,Northeast,West Virginia,3549,September,191
+2025,Midwest,Illinois,62752,September,3352
+2025,Midwest,Indiana,24296,September,1453
+2025,Midwest,Iowa,12171,September,356
+2025,Midwest,Kansas,7964,September,444
+2025,Midwest,Kentucky,11444,September,1012
+2025,Midwest,Michigan,33443,September,1632
+2025,Midwest,Minnesota,21238,September,468
+2025,Midwest,Missouri,22432,September,1511
+2025,Midwest,Nebraska,7424,September,311
+2025,Midwest,North Dakota,3064,September,52
+2025,Midwest,Ohio,38388,September,2365
+2025,Midwest,South Dakota,3228,September,69
+2025,Midwest,Wisconsin,26647,September,749
+2025,South,Alabama,18123,September,1418
+2025,South,Arkansas,6434,September,454
+2025,South,Florida,304690,September,19969
+2025,South,Georgia,125757,September,9357
+2025,South,Louisiana,15435,September,1119
+2025,South,Mississippi,8993,September,632
+2025,South,North Carolina,59110,September,4008
+2025,South,South Carolina,29001,September,2152
+2025,South,Tennessee,24593,September,1699
+2025,West,Alaska,562,September,34
+2025,West,Arizona,10200,September,730
+2025,West,California,49717,September,2934
+2025,West,Colorado,12453,September,591
+2025,West,Hawaii,495,September,49
+2025,West,Idaho,1671,September,68
+2025,West,Montana,1194,September,45
+2025,West,Nevada,6495,September,442
+2025,West,New Mexico,1782,September,113
+2025,West,Oklahoma,7409,September,525
+2025,West,Oregon,3005,September,170
+2025,West,Texas,85508,September,5625
+2025,West,Utah,3617,September,232
+2025,West,Washington,7483,September,404
+2025,West,Wyoming,835,September,31
+2025,Atlantic Canada,Quebec,50910,September,2185
+2025,Atlantic Canada,New Brunswick,5062,September,101
+2025,Atlantic Canada,Newfoundland,3384,September,200
+2025,Atlantic Canada,Nova Scotia,7823,September,184
+2025,Atlantic Canada,P.E. Island,842,September,13
+2025,Central Canada,Ontario,241749,September,13328
+2025,Western Canada,Alberta,17989,September,810
+2025,Western Canada,British Columbia,8539,September,620
+2025,Western Canada,Manitoba,6093,September,161
+2025,Western Canada,Saskatchewan,2902,September,97
+2025,Western Canada,Other Canada,421,September,12
+2025,Northern Europe,U.K.,202160,September,17318
+2025,Northern Europe,Denmark,637,September,13
+2025,Northern Europe,Finland,348,September,7
+2025,Northern Europe,Ireland,1572,September,131
+2025,Northern Europe,Norway,564,September,33
+2025,Northern Europe,Sweden,1111,September,36
+2025,Southern Europe,Greece,250,September,16
+2025,Southern Europe,Italy,7849,September,243
+2025,Southern Europe,Portugal,6453,September,1242
+2025,Southern Europe,Spain,2507,September,174
+2025,Western Europe,Austria,1344,September,43
+2025,Western Europe,Belgium,1383,September,107
+2025,Western Europe,France,4209,September,171
+2025,Western Europe,Germany,13111,September,566
+2025,Western Europe,Luxemburg,183,September,5
+2025,Western Europe,Netherlands,5684,September,576
+2025,Western Europe,Switzerland,2647,September,74
+2025,Central/East Europe,Czechoslovakia,489,September,19
+2025,Central/East Europe,Hungary,288,September,5
+2025,Central/East Europe,Poland,1319,September,74
+2025,Central/East Europe,Russia,321,September,19
+2025,Central/East Europe,Ukraine,280,September,15
+2025,Central/East Europe,Other Europe,1779,September,76
+2025,Central America,Mexico,5972,September,531
+2025,Central America,Belize,808,September,89
+2025,Central America,Costa Rica,1218,September,72
+2025,Central America,El Salvador,183,September,12
+2025,Central America,Guatemala,798,September,68
+2025,Central America,Honduras,270,September,23
+2025,Central America,Nicaragua,88,September,4
+2025,Central America,Panama,2704,September,264
+2025,South America,Argentina,16001,September,1746
+2025,South America,Bolivia,93,September,7
+2025,South America,Brazil,4587,September,339
+2025,South America,Chile,7568,September,647
+2025,South America,Colombia,6675,September,682
+2025,South America,Ecuador,1481,September,52
+2025,South America,Paraguay,481,September,36
+2025,South America,Peru,6703,September,331
+2025,South America,Uruguay,2911,September,421
+2025,South America,Venezuela,206,September,18
+2025,South America,Other South America,50,September,3
+2025,Caribbean,Antigua,2967,September,220
+2025,Caribbean,Bahamas,8624,September,611
+2025,Caribbean,Barbados,4382,September,339
+2025,Caribbean,Bermuda,2936,September,128
+2025,Caribbean,British Virgin Is.,1559,September,114
+2025,Caribbean,Cayman Is.,28966,September,1985
+2025,Caribbean,Dominica,264,September,19
+2025,Caribbean,Grenada,654,September,60
+2025,Caribbean,Guyana,2515,September,146
+2025,Caribbean,Montserrat,121,September,2
+2025,Caribbean,St. Kitts/Nevis/Anguilla,1242,September,118
+2025,Caribbean,St. Lucia,1002,September,100
+2025,Caribbean,St. Vincent,647,September,40
+2025,Caribbean,Turks & Caicos Is.,4351,September,389
+2025,Caribbean,Trinidad & Tobago,11228,September,1011
+2025,Caribbean,Aruba,438,September,23
+2025,Caribbean,Cuba,2232,September,140
+2025,Caribbean,Curacao,634,September,71
+2025,Caribbean,Dominican Republic,4896,September,506
+2025,Caribbean,Guadelope,144,September,12
+2025,Caribbean,Haiti,2096,September,90
+2025,Caribbean,Puerto Rico,927,September,66
+2025,Caribbean,St. Maarten,1560,September,123
+2025,Caribbean,Surinam,329,September,24
+2025,Caribbean,All other Caribbean,756,September,59
+2025,Asia,India,1915,September,156
+2025,Asia,Pakistan,34,September,5
+2025,Asia,Japan,850,September,64
+2025,Asia,China,5279,September,420
+2025,Asia,Taiwan,35,September,1
+2025,Asia,Korea,250,September,13
+2025,Asia,Philippines,498,September,42
+2025,Asia,Singapore,126,September,5
+2025,Asia,Other Asia,400,September,45
+2025,Africa,Ghana,171,September,12
+2025,Africa,Kenya,222,September,24
+2025,Africa,Nigeria,373,September,34
+2025,Africa,South Africa,411,September,9
+2025,Africa,Other Africa,407,September,25
+2025,Other Countries,Israel,742,September,49
+2025,Other Countries,Saudi Arabia,108,September,4
+2025,Other Countries,Turkey,128,September,7
+2025,Other Countries,Egypt,46,September,7
+2025,Other Countries,Kuwait,22,September,1
+2025,Other Countries,Qatar,89,September,0
+2025,Other Countries,Syria,0,September,0
+2025,Other Countries,UAE,555,September,31
+2025,Other Countries,Other Middle East,86,September,1
+2025,Other Countries,Australia,2065,September,100
+2025,Other Countries,New Zealand,297,September,15
+2025,Other Countries,All Other Ctries,85,September,1
+2025,Northeast,Connecticut,56642,October,3011
+2025,Northeast,Delaware,10484,October,648
+2025,Northeast,Maine,5066,October,272
+2025,Northeast,Maryland,80850,October,5434
+2025,Northeast,Massachusetts,46943,October,2234
+2025,Northeast,New Hampshire,5692,October,261
+2025,Northeast,New Jersey,102708,October,5394
+2025,Northeast,New York,323720,October,19172
+2025,Northeast,Pennsylvania,80795,October,4524
+2025,Northeast,Rhode Island,4925,October,251
+2025,Northeast,Vermont,2284,October,86
+2025,Northeast,Virginia,47637,October,2625
+2025,Northeast,Washington D.C.,9405,October,530
+2025,Northeast,West Virginia,3549,October,197
+2025,Midwest,Illinois,62752,October,3376
+2025,Midwest,Indiana,24296,October,2035
+2025,Midwest,Iowa,12171,October,410
+2025,Midwest,Kansas,7964,October,448
+2025,Midwest,Kentucky,11444,October,745
+2025,Midwest,Michigan,33443,October,1601
+2025,Midwest,Minnesota,21238,October,575
+2025,Midwest,Missouri,22432,October,1292
+2025,Midwest,Nebraska,7424,October,343
+2025,Midwest,North Dakota,3064,October,87
+2025,Midwest,Ohio,38388,October,2079
+2025,Midwest,South Dakota,3228,October,106
+2025,Midwest,Wisconsin,26647,October,1173
+2025,South,Alabama,18123,October,1113
+2025,South,Arkansas,6434,October,402
+2025,South,Florida,304690,October,19253
+2025,South,Georgia,125757,October,8962
+2025,South,Louisiana,15435,October,1068
+2025,South,Mississippi,8993,October,680
+2025,South,North Carolina,59110,October,3508
+2025,South,South Carolina,29001,October,2035
+2025,South,Tennessee,24593,October,2242
+2025,West,Alaska,562,October,48
+2025,West,Arizona,10200,October,766
+2025,West,California,49717,October,2718
+2025,West,Colorado,12453,October,778
+2025,West,Hawaii,495,October,42
+2025,West,Idaho,1671,October,84
+2025,West,Montana,1194,October,71
+2025,West,Nevada,6495,October,420
+2025,West,New Mexico,1782,October,75
+2025,West,Oklahoma,7409,October,431
+2025,West,Oregon,3005,October,162
+2025,West,Texas,85508,October,5257
+2025,West,Utah,3617,October,209
+2025,West,Washington,7483,October,439
+2025,West,Wyoming,835,October,49
+2025,Atlantic Canada,Quebec,50910,October,1829
+2025,Atlantic Canada,New Brunswick,5062,October,120
+2025,Atlantic Canada,Newfoundland,3384,October,329
+2025,Atlantic Canada,Nova Scotia,7823,October,277
+2025,Atlantic Canada,P.E. Island,842,October,20
+2025,Central Canada,Ontario,241749,October,13288
+2025,Western Canada,Alberta,17989,October,699
+2025,Western Canada,British Columbia,8539,October,473
+2025,Western Canada,Manitoba,6093,October,86
+2025,Western Canada,Saskatchewan,2902,October,123
+2025,Western Canada,Other Canada,421,October,33
+2025,Northern Europe,U.K.,202160,October,14644
+2025,Northern Europe,Denmark,637,October,24
+2025,Northern Europe,Finland,348,October,4
+2025,Northern Europe,Ireland,1572,October,100
+2025,Northern Europe,Norway,564,October,29
+2025,Northern Europe,Sweden,1111,October,38
+2025,Southern Europe,Greece,250,October,10
+2025,Southern Europe,Italy,7849,October,297
+2025,Southern Europe,Portugal,6453,October,362
+2025,Southern Europe,Spain,2507,October,129
+2025,Western Europe,Austria,1344,October,46
+2025,Western Europe,Belgium,1383,October,65
+2025,Western Europe,France,4209,October,209
+2025,Western Europe,Germany,13111,October,659
+2025,Western Europe,Luxemburg,183,October,7
+2025,Western Europe,Netherlands,5684,October,337
+2025,Western Europe,Switzerland,2647,October,109
+2025,Central/East Europe,Czechoslovakia,489,October,17
+2025,Central/East Europe,Hungary,288,October,4
+2025,Central/East Europe,Poland,1319,October,52
+2025,Central/East Europe,Russia,321,October,14
+2025,Central/East Europe,Ukraine,280,October,25
+2025,Central/East Europe,Other Europe,1779,October,78
+2025,Central America,Mexico,5972,October,388
+2025,Central America,Belize,808,October,74
+2025,Central America,Costa Rica,1218,October,61
+2025,Central America,El Salvador,183,October,10
+2025,Central America,Guatemala,798,October,31
+2025,Central America,Honduras,270,October,10
+2025,Central America,Nicaragua,88,October,5
+2025,Central America,Panama,2704,October,153
+2025,South America,Argentina,16001,October,1450
+2025,South America,Bolivia,93,October,8
+2025,South America,Brazil,4587,October,323
+2025,South America,Chile,7568,October,493
+2025,South America,Colombia,6675,October,1011
+2025,South America,Ecuador,1481,October,95
+2025,South America,Paraguay,481,October,107
+2025,South America,Peru,6703,October,494
+2025,South America,Uruguay,2911,October,328
+2025,South America,Venezuela,206,October,14
+2025,South America,Other South America,50,October,2
+2025,Caribbean,Antigua,2967,October,135
+2025,Caribbean,Bahamas,8624,October,680
+2025,Caribbean,Barbados,4382,October,353
+2025,Caribbean,Bermuda,2936,October,189
+2025,Caribbean,British Virgin Is.,1559,October,61
+2025,Caribbean,Cayman Is.,28966,October,1669
+2025,Caribbean,Dominica,264,October,7
+2025,Caribbean,Grenada,654,October,51
+2025,Caribbean,Guyana,2515,October,191
+2025,Caribbean,Montserrat,121,October,6
+2025,Caribbean,St. Kitts/Nevis/Anguilla,1242,October,74
+2025,Caribbean,St. Lucia,1002,October,103
+2025,Caribbean,St. Vincent,647,October,36
+2025,Caribbean,Turks & Caicos Is.,4351,October,261
+2025,Caribbean,Trinidad & Tobago,11228,October,767
+2025,Caribbean,Aruba,438,October,28
+2025,Caribbean,Cuba,2232,October,90
+2025,Caribbean,Curacao,634,October,54
+2025,Caribbean,Dominican Republic,4896,October,300
+2025,Caribbean,Guadelope,144,October,8
+2025,Caribbean,Haiti,2096,October,188
+2025,Caribbean,Puerto Rico,927,October,58
+2025,Caribbean,St. Maarten,1560,October,106
+2025,Caribbean,Surinam,329,October,26
+2025,Caribbean,All other Caribbean,756,October,54
+2025,Asia,India,1915,October,92
+2025,Asia,Pakistan,34,October,5
+2025,Asia,Japan,850,October,63
+2025,Asia,China,5279,October,417
+2025,Asia,Taiwan,35,October,0
+2025,Asia,Korea,250,October,18
+2025,Asia,Philippines,498,October,21
+2025,Asia,Singapore,126,October,11
+2025,Asia,Other Asia,400,October,18
+2025,Africa,Ghana,171,October,5
+2025,Africa,Kenya,222,October,15
+2025,Africa,Nigeria,373,October,16
+2025,Africa,South Africa,411,October,24
+2025,Africa,Other Africa,407,October,21
+2025,Other Countries,Israel,742,October,21
+2025,Other Countries,Saudi Arabia,108,October,1
+2025,Other Countries,Turkey,128,October,1
+2025,Other Countries,Egypt,46,October,6
+2025,Other Countries,Kuwait,22,October,0
+2025,Other Countries,Qatar,89,October,0
+2025,Other Countries,Syria,0,October,0
+2025,Other Countries,UAE,555,October,27
+2025,Other Countries,Other Middle East,86,October,8
+2025,Other Countries,Australia,2065,October,79
+2025,Other Countries,New Zealand,297,October,18
+2025,Other Countries,All Other Ctries,85,October,4
+2025,Northeast,Connecticut,56642,November,2092
+2025,Northeast,Delaware,10484,November,190
+2025,Northeast,Maine,5066,November,180
+2025,Northeast,Maryland,80850,November,1681
+2025,Northeast,Massachusetts,46943,November,1162
+2025,Northeast,New Hampshire,5692,November,125
+2025,Northeast,New Jersey,102708,November,2316
+2025,Northeast,New York,323720,November,11235
+2025,Northeast,Pennsylvania,80795,November,1305
+2025,Northeast,Rhode Island,4925,November,104
+2025,Northeast,Vermont,2284,November,86
+2025,Northeast,Virginia,47637,November,830
+2025,Northeast,Washington D.C.,9405,November,215
+2025,Northeast,West Virginia,3549,November,32
+2025,Midwest,Illinois,62752,November,712
+2025,Midwest,Indiana,24296,November,205
+2025,Midwest,Iowa,12171,November,130
+2025,Midwest,Kansas,7964,November,129
+2025,Midwest,Kentucky,11444,November,87
+2025,Midwest,Michigan,33443,November,381
+2025,Midwest,Minnesota,21238,November,231
+2025,Midwest,Missouri,22432,November,276
+2025,Midwest,Nebraska,7424,November,54
+2025,Midwest,North Dakota,3064,November,40
+2025,Midwest,Ohio,38388,November,435
+2025,Midwest,South Dakota,3228,November,26
+2025,Midwest,Wisconsin,26647,November,227
+2025,South,Alabama,18123,November,226
+2025,South,Arkansas,6434,November,62
+2025,South,Florida,304690,November,13361
+2025,South,Georgia,125757,November,3286
+2025,South,Louisiana,15435,November,169
+2025,South,Mississippi,8993,November,73
+2025,South,North Carolina,59110,November,1030
+2025,South,South Carolina,29001,November,541
+2025,South,Tennessee,24593,November,309
+2025,West,Alaska,562,November,22
+2025,West,Arizona,10200,November,151
+2025,West,California,49717,November,1000
+2025,West,Colorado,12453,November,249
+2025,West,Hawaii,495,November,18
+2025,West,Idaho,1671,November,38
+2025,West,Montana,1194,November,24
+2025,West,Nevada,6495,November,107
+2025,West,New Mexico,1782,November,13
+2025,West,Oklahoma,7409,November,84
+2025,West,Oregon,3005,November,76
+2025,West,Texas,85508,November,1426
+2025,West,Utah,3617,November,74
+2025,West,Washington,7483,November,198
+2025,West,Wyoming,835,November,16
+2025,Atlantic Canada,Quebec,50910,November,343
+2025,Atlantic Canada,New Brunswick,5062,November,58
+2025,Atlantic Canada,Newfoundland,3384,November,27
+2025,Atlantic Canada,Nova Scotia,7823,November,170
+2025,Atlantic Canada,P.E. Island,842,November,13
+2025,Central Canada,Ontario,241749,November,6543
+2025,Western Canada,Alberta,17989,November,496
+2025,Western Canada,British Columbia,8539,November,386
+2025,Western Canada,Manitoba,6093,November,93
+2025,Western Canada,Saskatchewan,2902,November,92
+2025,Western Canada,Other Canada,421,November,10
+2025,Northern Europe,U.K.,202160,November,5335
+2025,Northern Europe,Denmark,637,November,18
+2025,Northern Europe,Finland,348,November,11
+2025,Northern Europe,Ireland,1572,November,36
+2025,Northern Europe,Norway,564,November,18
+2025,Northern Europe,Sweden,1111,November,36
+2025,Southern Europe,Greece,250,November,14
+2025,Southern Europe,Italy,7849,November,496
+2025,Southern Europe,Portugal,6453,November,34
+2025,Southern Europe,Spain,2507,November,212
+2025,Western Europe,Austria,1344,November,47
+2025,Western Europe,Belgium,1383,November,35
+2025,Western Europe,France,4209,November,102
+2025,Western Europe,Germany,13111,November,461
+2025,Western Europe,Luxemburg,183,November,8
+2025,Western Europe,Netherlands,5684,November,106
+2025,Western Europe,Switzerland,2647,November,91
+2025,Central/East Europe,Czechoslovakia,489,November,12
+2025,Central/East Europe,Hungary,288,November,4
+2025,Central/East Europe,Poland,1319,November,50
+2025,Central/East Europe,Russia,321,November,16
+2025,Central/East Europe,Ukraine,280,November,11
+2025,Central/East Europe,Other Europe,1779,November,77
+2025,Central America,Mexico,5972,November,396
+2025,Central America,Belize,808,November,74
+2025,Central America,Costa Rica,1218,November,72
+2025,Central America,El Salvador,183,November,43
+2025,Central America,Guatemala,798,November,40
+2025,Central America,Honduras,270,November,13
+2025,Central America,Nicaragua,88,November,3
+2025,Central America,Panama,2704,November,175
+2025,South America,Argentina,16001,November,216
+2025,South America,Bolivia,93,November,6
+2025,South America,Brazil,4587,November,143
+2025,South America,Chile,7568,November,63
+2025,South America,Colombia,6675,November,216
+2025,South America,Ecuador,1481,November,40
+2025,South America,Paraguay,481,November,6
+2025,South America,Peru,6703,November,40
+2025,South America,Uruguay,2911,November,12
+2025,South America,Venezuela,206,November,28
+2025,South America,Other South America,50,November,1
+2025,Caribbean,Antigua,2967,November,155
+2025,Caribbean,Bahamas,8624,November,337
+2025,Caribbean,Barbados,4382,November,301
+2025,Caribbean,Bermuda,2936,November,83
+2025,Caribbean,British Virgin Is.,1559,November,82
+2025,Caribbean,Cayman Is.,28966,November,1603
+2025,Caribbean,Dominica,264,November,18
+2025,Caribbean,Grenada,654,November,45
+2025,Caribbean,Guyana,2515,November,90
+2025,Caribbean,Montserrat,121,November,9
+2025,Caribbean,St. Kitts/Nevis/Anguilla,1242,November,77
+2025,Caribbean,St. Lucia,1002,November,55
+2025,Caribbean,St. Vincent,647,November,44
+2025,Caribbean,Turks & Caicos Is.,4351,November,220
+2025,Caribbean,Trinidad & Tobago,11228,November,660
+2025,Caribbean,Aruba,438,November,20
+2025,Caribbean,Cuba,2232,November,132
+2025,Caribbean,Curacao,634,November,68
+2025,Caribbean,Dominican Republic,4896,November,602
+2025,Caribbean,Guadelope,144,November,5
+2025,Caribbean,Haiti,2096,November,387
+2025,Caribbean,Puerto Rico,927,November,70
+2025,Caribbean,St. Maarten,1560,November,61
+2025,Caribbean,Surinam,329,November,10
+2025,Caribbean,All other Caribbean,756,November,14
+2025,Asia,India,1915,November,84
+2025,Asia,Pakistan,34,November,0
+2025,Asia,Japan,850,November,37
+2025,Asia,China,5279,November,378
+2025,Asia,Taiwan,35,November,15
+2025,Asia,Korea,250,November,26
+2025,Asia,Philippines,498,November,36
+2025,Asia,Singapore,126,November,2
+2025,Asia,Other Asia,400,November,45
+2025,Africa,Ghana,171,November,8
+2025,Africa,Kenya,222,November,10
+2025,Africa,Nigeria,373,November,9
+2025,Africa,South Africa,411,November,10
+2025,Africa,Other Africa,407,November,20
+2025,Other Countries,Israel,742,November,69
+2025,Other Countries,Saudi Arabia,108,November,4
+2025,Other Countries,Turkey,128,November,5
+2025,Other Countries,Egypt,46,November,2
+2025,Other Countries,Kuwait,22,November,0
+2025,Other Countries,Qatar,89,November,0
+2025,Other Countries,Syria,0,November,0
+2025,Other Countries,UAE,555,November,15
+2025,Other Countries,Other Middle East,86,November,5
+2025,Other Countries,Australia,2065,November,53
+2025,Other Countries,New Zealand,297,November,10
+2025,Other Countries,All Other Ctries,85,November,3
+2025,Northeast,Connecticut,56642,December,5631
+2025,Northeast,Delaware,10484,December,579
+2025,Northeast,Maine,5066,December,411
+2025,Northeast,Maryland,80850,December,4976
+2025,Northeast,Massachusetts,46943,December,4305
+2025,Northeast,New Hampshire,5692,December,312
+2025,Northeast,New Jersey,102708,December,6911
+2025,Northeast,New York,323720,December,27396
+2025,Northeast,Pennsylvania,80795,December,5072
+2025,Northeast,Rhode Island,4925,December,335
+2025,Northeast,Vermont,2284,December,148
+2025,Northeast,Virginia,47637,December,3027
+2025,Northeast,Washington D.C.,9405,December,633
+2025,Northeast,West Virginia,3549,December,220
+2025,Midwest,Illinois,62752,December,3441
+2025,Midwest,Indiana,24296,December,1059
+2025,Midwest,Iowa,12171,December,675
+2025,Midwest,Kansas,7964,December,477
+2025,Midwest,Kentucky,11444,December,473
+2025,Midwest,Michigan,33443,December,1752
+2025,Midwest,Minnesota,21238,December,1154
+2025,Midwest,Missouri,22432,December,1189
+2025,Midwest,Nebraska,7424,December,427
+2025,Midwest,North Dakota,3064,December,233
+2025,Midwest,Ohio,38388,December,1889
+2025,Midwest,South Dakota,3228,December,206
+2025,Midwest,Wisconsin,26647,December,1219
+2025,South,Alabama,18123,December,793
+2025,South,Arkansas,6434,December,345
+2025,South,Florida,304690,December,29091
+2025,South,Georgia,125757,December,9259
+2025,South,Louisiana,15435,December,656
+2025,South,Mississippi,8993,December,349
+2025,South,North Carolina,59110,December,3483
+2025,South,South Carolina,29001,December,1702
+2025,South,Tennessee,24593,December,1192
+2025,West,Alaska,562,December,47
+2025,West,Arizona,10200,December,621
+2025,West,California,49717,December,3392
+2025,West,Colorado,12453,December,893
+2025,West,Hawaii,495,December,47
+2025,West,Idaho,1671,December,108
+2025,West,Montana,1194,December,102
+2025,West,Nevada,6495,December,342
+2025,West,New Mexico,1782,December,108
+2025,West,Oklahoma,7409,December,430
+2025,West,Oregon,3005,December,224
+2025,West,Texas,85508,December,4702
+2025,West,Utah,3617,December,254
+2025,West,Washington,7483,December,663
+2025,West,Wyoming,835,December,44
+2025,Atlantic Canada,Quebec,50910,December,4758
+2025,Atlantic Canada,New Brunswick,5062,December,376
+2025,Atlantic Canada,Newfoundland,3384,December,65
+2025,Atlantic Canada,Nova Scotia,7823,December,404
+2025,Atlantic Canada,P.E. Island,842,December,43
+2025,Central Canada,Ontario,241749,December,20801
+2025,Western Canada,Alberta,17989,December,2153
+2025,Western Canada,British Columbia,8539,December,851
+2025,Western Canada,Manitoba,6093,December,599
+2025,Western Canada,Saskatchewan,2902,December,251
+2025,Western Canada,Other Canada,421,December,46
+2025,Northern Europe,U.K.,202160,December,16397
+2025,Northern Europe,Denmark,637,December,56
+2025,Northern Europe,Finland,348,December,65
+2025,Northern Europe,Ireland,1572,December,108
+2025,Northern Europe,Norway,564,December,45
+2025,Northern Europe,Sweden,1111,December,248
+2025,Southern Europe,Greece,250,December,29
+2025,Southern Europe,Italy,7849,December,1160
+2025,Southern Europe,Portugal,6453,December,35
+2025,Southern Europe,Spain,2507,December,170
+2025,Western Europe,Austria,1344,December,179
+2025,Western Europe,Belgium,1383,December,112
+2025,Western Europe,France,4209,December,256
+2025,Western Europe,Germany,13111,December,1450
+2025,Western Europe,Luxemburg,183,December,32
+2025,Western Europe,Netherlands,5684,December,316
+2025,Western Europe,Switzerland,2647,December,346
+2025,Central/East Europe,Czechoslovakia,489,December,55
+2025,Central/East Europe,Hungary,288,December,44
+2025,Central/East Europe,Poland,1319,December,132
+2025,Central/East Europe,Russia,321,December,43
+2025,Central/East Europe,Ukraine,280,December,30
+2025,Central/East Europe,Other Europe,1779,December,209
+2025,Central America,Mexico,5972,December,388
+2025,Central America,Belize,808,December,54
+2025,Central America,Costa Rica,1218,December,86
+2025,Central America,El Salvador,183,December,11
+2025,Central America,Guatemala,798,December,58
+2025,Central America,Honduras,270,December,20
+2025,Central America,Nicaragua,88,December,9
+2025,Central America,Panama,2704,December,189
+2025,South America,Argentina,16001,December,1068
+2025,South America,Bolivia,93,December,6
+2025,South America,Brazil,4587,December,464
+2025,South America,Chile,7568,December,401
+2025,South America,Colombia,6675,December,920
+2025,South America,Ecuador,1481,December,27
+2025,South America,Paraguay,481,December,31
+2025,South America,Peru,6703,December,451
+2025,South America,Uruguay,2911,December,78
+2025,South America,Venezuela,206,December,3
+2025,South America,Other South America,50,December,0
+2025,Caribbean,Antigua,2967,December,376
+2025,Caribbean,Bahamas,8624,December,717
+2025,Caribbean,Barbados,4382,December,498
+2025,Caribbean,Bermuda,2936,December,401
+2025,Caribbean,British Virgin Is.,1559,December,299
+2025,Caribbean,Cayman Is.,28966,December,3836
+2025,Caribbean,Dominica,264,December,16
+2025,Caribbean,Grenada,654,December,39
+2025,Caribbean,Guyana,2515,December,169
+2025,Caribbean,Montserrat,121,December,4
+2025,Caribbean,St. Kitts/Nevis/Anguilla,1242,December,72
+2025,Caribbean,St. Lucia,1002,December,56
+2025,Caribbean,St. Vincent,647,December,40
+2025,Caribbean,Turks & Caicos Is.,4351,December,393
+2025,Caribbean,Trinidad & Tobago,11228,December,810
+2025,Caribbean,Aruba,438,December,55
+2025,Caribbean,Cuba,2232,December,223
+2025,Caribbean,Curacao,634,December,70
+2025,Caribbean,Dominican Republic,4896,December,373
+2025,Caribbean,Guadelope,144,December,3
+2025,Caribbean,Haiti,2096,December,85
+2025,Caribbean,Puerto Rico,927,December,37
+2025,Caribbean,St. Maarten,1560,December,189
+2025,Caribbean,Surinam,329,December,20
+2025,Caribbean,All other Caribbean,756,December,65
+2025,Asia,India,1915,December,146
+2025,Asia,Pakistan,34,December,2
+2025,Asia,Japan,850,December,123
+2025,Asia,China,5279,December,486
+2025,Asia,Taiwan,35,December,6
+2025,Asia,Korea,250,December,15
+2025,Asia,Philippines,498,December,34
+2025,Asia,Singapore,126,December,14
+2025,Asia,Other Asia,400,December,34
+2025,Africa,Ghana,171,December,6
+2025,Africa,Kenya,222,December,24
+2025,Africa,Nigeria,373,December,21
+2025,Africa,South Africa,411,December,34
+2025,Africa,Other Africa,407,December,43
+2025,Other Countries,Israel,742,December,22
+2025,Other Countries,Saudi Arabia,108,December,22
+2025,Other Countries,Turkey,128,December,6
+2025,Other Countries,Egypt,46,December,5
+2025,Other Countries,Kuwait,22,December,4
+2025,Other Countries,Qatar,89,December,8
+2025,Other Countries,Syria,0,December,0
+2025,Other Countries,UAE,555,December,67
+2025,Other Countries,Other Middle East,86,December,10
+2025,Other Countries,Australia,2065,December,174
+2025,Other Countries,New Zealand,297,December,44
+2025,Other Countries,All Other Ctries,85,December,5
